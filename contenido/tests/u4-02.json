@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: interfaces de usuario",
+ "preguntas": [
+  {
+   "p": "En la cascada de CSS, ¿qué selector pesa más?",
+   "o": [
+    "Todos pesan lo mismo",
+    "Un elemento, como p",
+    ".clase",
+    "#id"
+   ],
+   "c": 3,
+   "e": "Un #id pesa más que una .clase, y esta más que un elemento.",
+   "a": "4.2.2"
+  },
+  {
+   "p": "¿En qué consiste el enfoque de móviles primero?",
+   "o": [
+    "Hacer una aplicación nativa antes que la web",
+    "Usar solo imágenes vectoriales",
+    "Diseñar para la pantalla pequeña y añadir mejoras con consultas de medios",
+    "Ocultar contenido en el escritorio"
+   ],
+   "c": 2,
+   "e": "Las consultas de medios añaden columnas y detalles en pantallas grandes.",
+   "a": "4.2.3"
+  },
+  {
+   "p": "¿Cuántas columnas tiene la rejilla de Bootstrap?",
+   "o": [
+    "16",
+    "10",
+    "24",
+    "12"
+   ],
+   "c": 3,
+   "e": "Las clases indican cuántas de las 12 columnas ocupa cada elemento.",
+   "a": "4.3.1"
+  },
+  {
+   "p": "¿Por qué hay que evitar innerHTML con datos que no controlas?",
+   "o": [
+    "Porque borra el CSS",
+    "Porque es más lento que textContent en todos los casos",
+    "Porque no funciona en móviles",
+    "Porque un texto con código HTML se interpretaría como parte de la página"
+   ],
+   "c": 3,
+   "e": "Con datos ajenos, crea los nodos y asigna textContent, o usa React.",
+   "a": "4.3.2"
+  },
+  {
+   "p": "¿Qué contraste mínimo piden las WCAG para el texto normal?",
+   "o": [
+    "2:1",
+    "3:1",
+    "7:1 siempre",
+    "4,5:1"
+   ],
+   "c": 3,
+   "e": "Es uno de los requisitos básicos de accesibilidad.",
+   "a": "4.4"
+  },
+  {
+   "p": "¿Qué herramienta crea y sirve el proyecto de React durante el desarrollo?",
+   "o": [
+    "Newman",
+    "NocoDB",
+    "Storybook",
+    "Vite"
+   ],
+   "c": 3,
+   "e": "Vite crea el proyecto, lo sirve con recarga y lo construye para publicarlo.",
+   "a": "4.5.2"
+  },
+  {
+   "p": "¿Qué hook guarda el estado de un componente funcional?",
+   "o": [
+    "useEffect",
+    "useMemo",
+    "useState",
+    "useContext"
+   ],
+   "c": 2,
+   "e": "Devuelve el valor actual y una función para modificarlo.",
+   "a": "4.5.4"
+  },
+  {
+   "p": "¿Para qué sirve la prop key en una lista de React?",
+   "o": [
+    "Para cifrar los datos",
+    "Para identificar cada elemento y saber cuál ha cambiado",
+    "Para ordenar la lista",
+    "Para darle estilo al elemento"
+   ],
+   "c": 1,
+   "e": "Debe ser estable y única entre hermanos.",
+   "a": "4.5.4"
+  },
+  {
+   "p": "¿Qué herramienta documenta y muestra los componentes de forma aislada?",
+   "o": [
+    "Bootstrap",
+    "React Router",
+    "Storybook",
+    "Vitest"
+   ],
+   "c": 2,
+   "e": "Cada historia muestra el componente con unas props concretas.",
+   "a": "4.6.1"
+  },
+  {
+   "p": "¿Qué ventaja tiene HashRouter para publicar en un servidor estático?",
+   "o": [
+    "Cifra las rutas",
+    "Evita tener que compilar",
+    "Hace la aplicación más rápida",
+    "La ruta va detrás de # y el servidor siempre entrega la misma página"
+   ],
+   "c": 3,
+   "e": "Así funciona en cualquier alojamiento estático sin configurar el servidor.",
+   "a": "4.7.1"
+  }
+ ]
+}

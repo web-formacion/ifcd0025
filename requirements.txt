@@ -1,0 +1,4 @@
+# Construcción de la web con JupyterLite y el núcleo de JavaScript
+jupyterlite-core==0.8.8
+jupyterlite-javascript-kernel==0.4.0a5
+jupyter-server==2.21.1

@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: aplicaciones web dinámicas",
+ "preguntas": [
+  {
+   "p": "¿Cuánto tarda Promise.all con dos esperas de 100 ms?",
+   "o": [
+    "No termina nunca",
+    "Unos 100 ms",
+    "Unos 50 ms",
+    "Unos 200 ms"
+   ],
+   "c": 1,
+   "e": "Las dos promesas avanzan en paralelo.",
+   "a": "5.1"
+  },
+  {
+   "p": "¿Por qué Rumbo no llama a NocoDB directamente desde React?",
+   "o": [
+    "Porque React no puede hacer peticiones HTTP",
+    "Porque NocoDB solo admite XML",
+    "Porque así la página carga más rápido",
+    "Porque el token quedaría a la vista y no se aplicarían las reglas del negocio"
+   ],
+   "c": 3,
+   "e": "Además, NocoDB no envía cabeceras CORS para otro origen.",
+   "a": "5.2.1"
+  },
+  {
+   "p": "¿Qué código devuelve la API de Rumbo al reservar en una salida completa?",
+   "o": [
+    "201",
+    "409",
+    "404",
+    "400"
+   ],
+   "c": 1,
+   "e": "409 indica un conflicto con el estado del recurso.",
+   "a": "5.2.2"
+  },
+  {
+   "p": "¿Dónde se guarda el token de NocoDB en el servidor?",
+   "o": [
+    "En el README",
+    "En un fichero .env excluido del repositorio con .gitignore",
+    "En la URL de cada petición",
+    "En el código de React"
+   ],
+   "c": 1,
+   "e": "Los secretos van en variables de entorno, nunca en el código.",
+   "a": "5.2.3"
+  },
+  {
+   "p": "¿En qué se diferencia fetch de Axios ante una respuesta 404?",
+   "o": [
+    "Axios no rechaza la promesa; fetch sí",
+    "Ninguno puede leer el código de estado",
+    "Los dos la rechazan",
+    "fetch no rechaza la promesa; Axios sí"
+   ],
+   "c": 3,
+   "e": "Con fetch hay que comprobar r.ok.",
+   "a": "5.3"
+  },
+  {
+   "p": "¿Para qué sirve el AbortController del hook useDatos?",
+   "o": [
+    "Para cifrar la respuesta",
+    "Para repetir la petición si falla",
+    "Para cancelar la petición si el componente desaparece o cambian las dependencias",
+    "Para guardar los datos en caché"
+   ],
+   "c": 2,
+   "e": "Evita que una respuesta tardía sobrescriba otra más reciente.",
+   "a": "5.4.1"
+  },
+  {
+   "p": "¿Qué comparte el contexto de React en Rumbo?",
+   "o": [
+    "El socio activo",
+    "La configuración de Vite",
+    "La lista de senderos",
+    "El token de NocoDB"
+   ],
+   "c": 0,
+   "e": "Cualquier descendiente lo lee con useContext.",
+   "a": "5.4.2"
+  },
+  {
+   "p": "¿Qué comprueba una prueba de extremo a extremo?",
+   "o": [
+    "Solo la consulta SQL",
+    "El sistema completo, desde el navegador hasta la base de datos",
+    "Una función aislada",
+    "Solo el CSS"
+   ],
+   "c": 1,
+   "e": "En Rumbo reserva una plaza en Chrome y comprueba que la lista se actualiza.",
+   "a": "5.5.1"
+  },
+  {
+   "p": "¿Cómo se evita la inyección en el filtro de salidas por fecha?",
+   "o": [
+    "Validando que el parámetro tenga la forma AAAA-MM-DD antes de usarlo",
+    "Usando POST en lugar de GET",
+    "Guardando la fecha en el contexto",
+    "Pasando la fecha en mayúsculas"
+   ],
+   "c": 0,
+   "e": "Se valida con una lista de lo permitido y se rechaza todo lo demás.",
+   "a": "5.6.1"
+  },
+  {
+   "p": "¿Qué práctica de DevOps compila y prueba automáticamente cada cambio?",
+   "o": [
+    "El despliegue manual",
+    "La monitorización",
+    "La infraestructura como código",
+    "La integración continua"
+   ],
+   "c": 3,
+   "e": "Si las pruebas pasan, la entrega continua deja el cambio listo.",
+   "a": "5.7.1"
+  }
+ ]
+}

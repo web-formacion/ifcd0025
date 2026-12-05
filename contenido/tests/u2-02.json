@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: programación con JavaScript",
+ "preguntas": [
+  {
+   "p": "¿Qué tres estructuras bastan para escribir cualquier algoritmo?",
+   "o": [
+    "Secuencia, selección e iteración",
+    "Bucles, módulos y excepciones",
+    "Entrada, proceso y salida",
+    "Variables, funciones y clases"
+   ],
+   "c": 0,
+   "e": "Es el resultado clásico de la programación estructurada.",
+   "a": "2.1.2"
+  },
+  {
+   "p": "¿Cómo se ejecuta JavaScript en los motores actuales?",
+   "o": [
+    "Compilado a un ejecutable antes de distribuirlo",
+    "Solo interpretado línea a línea",
+    "Traducido a Java",
+    "Con compilación justo a tiempo (JIT)"
+   ],
+   "c": 3,
+   "e": "El motor interpreta al principio y compila las partes que más se repiten.",
+   "a": "2.1.3"
+  },
+  {
+   "p": "¿Qué devuelve 5 === \"5\"?",
+   "o": [
+    "true",
+    "Un error",
+    "undefined",
+    "false"
+   ],
+   "c": 3,
+   "e": "=== compara valor y tipo sin conversiones.",
+   "a": "2.3.3"
+  },
+  {
+   "p": "¿Qué declaración usarías para un valor que no se va a reasignar?",
+   "o": [
+    "let",
+    "static",
+    "var",
+    "const"
+   ],
+   "c": 3,
+   "e": "const impide la reasignación; let la permite.",
+   "a": "2.3.1"
+  },
+  {
+   "p": "¿Qué método de los arrays devuelve solo los elementos que cumplen una condición?",
+   "o": [
+    "map",
+    "forEach",
+    "reduce",
+    "filter"
+   ],
+   "c": 3,
+   "e": "map transforma, filter selecciona y reduce acumula.",
+   "a": "2.5.2"
+  },
+  {
+   "p": "¿Qué hace el operador ?? en a ?? b?",
+   "o": [
+    "Devuelve b solo si a es null o undefined",
+    "Devuelve b si a es falso, 0 o cadena vacía",
+    "Compara a y b sin conversión de tipos",
+    "Lanza un error si a no existe"
+   ],
+   "c": 0,
+   "e": "?? da un valor por defecto solo para valores ausentes.",
+   "a": "2.3.3"
+  },
+  {
+   "p": "¿Cómo se marca un campo privado en una clase de JavaScript?",
+   "o": [
+    "Con # delante del nombre",
+    "Con _ delante del nombre",
+    "Con la palabra private",
+    "Con static"
+   ],
+   "c": 0,
+   "e": "Los campos con # no se pueden leer ni modificar desde fuera de la clase.",
+   "a": "2.6.2"
+  },
+  {
+   "p": "¿Qué función convierte un texto JSON en objetos de JavaScript?",
+   "o": [
+    "JSON.load",
+    "JSON.stringify",
+    "JSON.parse",
+    "Object.from"
+   ],
+   "c": 2,
+   "e": "JSON.parse analiza el texto; JSON.stringify hace lo contrario.",
+   "a": "2.9"
+  },
+  {
+   "p": "En Express, ¿qué es un middleware?",
+   "o": [
+    "Una plantilla de Pug",
+    "Un fichero de configuración de npm",
+    "Una función que actúa sobre las peticiones antes de llegar a la ruta",
+    "Una tabla de la base de datos"
+   ],
+   "c": 2,
+   "e": "Sirve para registrar, interpretar el cuerpo o comprobar permisos.",
+   "a": "2.10.2"
+  },
+  {
+   "p": "¿Para qué sirve Pug en la aplicación de Express?",
+   "o": [
+    "Para generar HTML a partir de plantillas",
+    "Para probar la API",
+    "Para guardar los datos",
+    "Para compilar JavaScript"
+   ],
+   "c": 0,
+   "e": "Express pasa los datos a la plantilla y Pug produce la página.",
+   "a": "2.11"
+  }
+ ]
+}

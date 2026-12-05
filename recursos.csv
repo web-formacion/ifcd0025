@@ -1,0 +1,11 @@
+codigo;tipo;titulo;destino
+u1-01;Ejecuta;Cuaderno de la unidad: datos, formatos y primeros pasos con JavaScript;lab/lab/index.html?path=u1/u1-01.ipynb
+u1-02;Compruébalo;Test de la unidad: la web, el software y sus herramientas;tests/u1-02.json
+u2-01;Ejecuta;Cuaderno de la unidad: programar en JavaScript paso a paso;lab/lab/index.html?path=u2/u2-01.ipynb
+u2-02;Compruébalo;Test de la unidad: programación con JavaScript;tests/u2-02.json
+u3-01;Ejecuta;Cuaderno de la unidad: consultas sobre los datos de Rumbo;lab/lab/index.html?path=u3/u3-01.ipynb
+u3-02;Compruébalo;Test de la unidad: almacén de datos;tests/u3-02.json
+u4-01;Ejecuta;Cuaderno de la unidad: componentes y estado sin framework;lab/lab/index.html?path=u4/u4-01.ipynb
+u4-02;Compruébalo;Test de la unidad: interfaces de usuario;tests/u4-02.json
+u5-01;Ejecuta;Cuaderno de la unidad: promesas, fetch y reglas de negocio;lab/lab/index.html?path=u5/u5-01.ipynb
+u5-02;Compruébalo;Test de la unidad: integración front-end y back-end;tests/u5-02.json

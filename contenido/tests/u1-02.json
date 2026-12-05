@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: la web, el software y sus herramientas",
+ "preguntas": [
+  {
+   "p": "¿Qué papel tiene el sistema operativo?",
+   "o": [
+    "Es la parte física del ordenador",
+    "Traduce HTML a CSS",
+    "Reparte el procesador y la memoria entre los programas y les ofrece servicios comunes",
+    "Guarda las versiones del código"
+   ],
+   "c": 2,
+   "e": "El sistema operativo media entre el hardware y los programas.",
+   "a": "1.1.1"
+  },
+  {
+   "p": "¿Cuáles son las tres ideas en las que se apoya la web?",
+   "o": [
+    "HTML, URL y HTTP",
+    "TCP, IP y DNS",
+    "Correo, chat y FTP",
+    "CSS, JSON y SQL"
+   ],
+   "c": 0,
+   "e": "HTML para los documentos, URL para nombrar recursos y HTTP para pedirlos.",
+   "a": "1.1.2"
+  },
+  {
+   "p": "En una página web, ¿qué lenguaje se encarga de la presentación?",
+   "o": [
+    "JavaScript",
+    "HTTP",
+    "HTML",
+    "CSS"
+   ],
+   "c": 3,
+   "e": "HTML estructura, CSS presenta y JavaScript da comportamiento.",
+   "a": "1.1.2"
+  },
+  {
+   "p": "¿Qué código de estado HTTP indica que se ha creado un recurso?",
+   "o": [
+    "201",
+    "200",
+    "500",
+    "404"
+   ],
+   "c": 0,
+   "e": "200 es correcto, 201 creado, 404 no existe y 500 error del servidor.",
+   "a": "1.2.1"
+  },
+  {
+   "p": "¿Dónde se ejecuta el back-end?",
+   "o": [
+    "En el navegador",
+    "En el editor de código",
+    "En la base de datos",
+    "En el servidor"
+   ],
+   "c": 3,
+   "e": "El back-end recibe las peticiones, aplica las reglas y habla con la base de datos.",
+   "a": "1.2.2"
+  },
+  {
+   "p": "¿Qué permite que JavaScript se use también en el servidor?",
+   "o": [
+    "Node.js",
+    "CSS",
+    "React",
+    "Bootstrap"
+   ],
+   "c": 0,
+   "e": "Con Node.js una misma persona puede trabajar en el front-end y en el back-end.",
+   "a": "1.2.2"
+  },
+  {
+   "p": "¿Cómo se clasifica un fichero JSON?",
+   "o": [
+    "Datos semiestructurados",
+    "Imagen de mapa de bits",
+    "Imagen vectorial",
+    "Datos no estructurados"
+   ],
+   "c": 0,
+   "e": "JSON tiene estructura, pero flexible.",
+   "a": "1.3"
+  },
+  {
+   "p": "¿Qué formato de imagen conviene para un logotipo que debe verse nítido a cualquier tamaño?",
+   "o": [
+    "JPEG",
+    "SVG",
+    "PNG",
+    "WebP"
+   ],
+   "c": 1,
+   "e": "SVG es vectorial: guarda formas geométricas en lugar de píxeles.",
+   "a": "1.3"
+  },
+  {
+   "p": "En Git, ¿cómo se llama cada instantánea de la historia del proyecto?",
+   "o": [
+    "Issue",
+    "Sprint",
+    "Tablero",
+    "Commit"
+   ],
+   "c": 3,
+   "e": "Cada commit registra qué cambió, quién y por qué.",
+   "a": "1.4.2"
+  },
+  {
+   "p": "En Scrum, ¿cuánto dura normalmente un sprint?",
+   "o": [
+    "Seis meses",
+    "De una a cuatro semanas",
+    "Un día",
+    "Un año"
+   ],
+   "c": 1,
+   "e": "Al final de cada sprint el equipo entrega un incremento del producto.",
+   "a": "1.4.3"
+  }
+ ]
+}

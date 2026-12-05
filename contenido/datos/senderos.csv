@@ -1,0 +1,25 @@
+id,codigo,nombre,zona,distancia_km,desnivel_m,dificultad,circular
+1,TB-01,"Sendero de los Almendros",Cumbres Altas,5.4,449,media,false
+2,TB-02,"Paso de la Fuente Fría",Llanos del Sur,16.5,348,alta,true
+3,TB-03,"Camino de las Lajas",Barranco de las Garzas,10.9,647,media,true
+4,TB-04,"Paso del Pinar",Cumbres Altas,17.8,439,alta,false
+5,TB-05,"Vereda de los Dragos",Cumbres Altas,10.9,229,media,false
+6,TB-06,"Camino de la Degollada",Barranco de las Garzas,14.7,300,alta,true
+7,TB-07,"Paso de las Salinas",Valle Escondido,7.6,243,baja,true
+8,TB-08,"Vereda del Roque Negro",Valle Escondido,11.4,501,media,true
+9,TB-09,"Vereda de la Ermita",Montes del Agua,15.6,696,alta,false
+10,TB-10,"Sendero de los Molinos",Cumbres Altas,15.3,687,alta,true
+11,TB-11,"Ruta de las Cuevas",Valle Escondido,9.6,871,alta,true
+12,TB-12,"Sendero del Faro",Valle Escondido,4,948,alta,false
+13,TB-13,"Sendero de la Hoya",Montes del Agua,12.1,150,media,true
+14,TB-14,"Paso de los Tilos",Valle Escondido,4.5,221,baja,true
+15,TB-15,"Vereda de las Cañadas",Cumbres Altas,6.4,757,alta,false
+16,TB-16,"Paso del Charco Azul",Cumbres Altas,16.6,273,alta,true
+17,TB-17,"Camino de la Atalaya",Barranco de las Garzas,4.7,276,baja,false
+18,TB-18,"Sendero de los Pastores",Barranco de las Garzas,5.1,300,baja,false
+19,TB-19,"Sendero de las Brezas",Cumbres Altas,6.9,662,alta,false
+20,TB-20,"Vereda del Volcán Chico",Barranco de las Garzas,8.4,183,media,true
+21,TB-21,"Vereda de la Cantera",Barranco de las Garzas,17,641,alta,true
+22,TB-22,"Sendero de los Laureles",Cumbres Altas,3.2,459,media,false
+23,TB-23,"Paso del Mirador Alto",Valle Escondido,6.8,219,baja,true
+24,TB-24,"Vereda de las Nieves",Costa del Viento,10.8,324,media,false

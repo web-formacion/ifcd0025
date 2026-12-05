@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: almacén de datos",
+ "preguntas": [
+  {
+   "p": "¿Qué tipo de base de datos usa tablas y SQL?",
+   "o": [
+    "Clave–valor",
+    "De grafos",
+    "Documental",
+    "Relacional"
+   ],
+   "c": 3,
+   "e": "Las NoSQL usan documentos, pares clave–valor, columnas o grafos.",
+   "a": "3.1.2"
+  },
+  {
+   "p": "¿Qué necesita una relación de muchos a muchos?",
+   "o": [
+    "Una tabla intermedia con una clave ajena a cada tabla",
+    "Una sola clave primaria compartida",
+    "Un índice UNIQUE",
+    "Duplicar los datos en las dos tablas"
+   ],
+   "c": 0,
+   "e": "En Rumbo, reservas resuelve la relación entre salidas y socios.",
+   "a": "3.2.1"
+  },
+  {
+   "p": "¿Qué indica ON DELETE CASCADE en una clave ajena?",
+   "o": [
+    "Que no se puede borrar nada",
+    "Que se borra la tabla entera",
+    "Que el borrado se deshace solo",
+    "Que al borrar la fila principal se borran las que dependen de ella"
+   ],
+   "c": 3,
+   "e": "Al borrar una salida se borran con ella sus reservas.",
+   "a": "3.2.3"
+  },
+  {
+   "p": "¿Qué juego de caracteres permite guardar cualquier carácter Unicode en MySQL?",
+   "o": [
+    "latin1",
+    "ascii",
+    "utf16le",
+    "utf8mb4"
+   ],
+   "c": 3,
+   "e": "La base de datos de Rumbo se crea con utf8mb4.",
+   "a": "3.2.3"
+  },
+  {
+   "p": "¿Por qué se usa el marcador ? al pasar datos a una consulta desde Node.js?",
+   "o": [
+    "Porque así se ejecuta en paralelo",
+    "Porque MySQL no admite comillas",
+    "Porque la biblioteca escapa los valores y evita la inyección",
+    "Porque la consulta es más corta"
+   ],
+   "c": 2,
+   "e": "Nunca se deben construir órdenes SQL concatenando datos del usuario.",
+   "a": "3.2.4"
+  },
+  {
+   "p": "¿Qué conserva un LEFT JOIN que no conserva un JOIN?",
+   "o": [
+    "Solo las filas repetidas",
+    "Nada: son equivalentes",
+    "Las filas de la tabla izquierda sin pareja",
+    "Las filas de la derecha sin pareja"
+   ],
+   "c": 2,
+   "e": "Por ejemplo, las salidas que todavía no tienen reservas.",
+   "a": "3.3.2"
+  },
+  {
+   "p": "¿Qué cláusula resume filas en grupos con funciones como COUNT o AVG?",
+   "o": [
+    "GROUP BY",
+    "WHERE",
+    "ORDER BY",
+    "LIMIT"
+   ],
+   "c": 0,
+   "e": "GROUP BY agrupa y las funciones de agregado calculan un valor por grupo.",
+   "a": "3.3.3"
+  },
+  {
+   "p": "¿Qué hace NocoDB con una base de datos existente?",
+   "o": [
+    "Genera una API REST con filtros, orden y paginación",
+    "Compila sus tablas a JavaScript",
+    "La convierte en una hoja de cálculo sin API",
+    "La migra a una base de datos NoSQL"
+   ],
+   "c": 0,
+   "e": "Y la protege con un token.",
+   "a": "3.5.1"
+  },
+  {
+   "p": "¿En qué cabecera se envía el token de la API de NocoDB?",
+   "o": [
+    "xc-token",
+    "X-Api-Key",
+    "Authorization-Noco",
+    "Cookie"
+   ],
+   "c": 0,
+   "e": "Cada petición a /api/v2 lleva la cabecera xc-token.",
+   "a": "3.5.3"
+  },
+  {
+   "p": "¿Qué herramienta ejecuta una colección de Postman desde la línea de órdenes?",
+   "o": [
+    "Newman",
+    "Workbench",
+    "NocoDB",
+    "Vite"
+   ],
+   "c": 0,
+   "e": "Permite automatizar las pruebas de la API.",
+   "a": "3.6"
+  }
+ ]
+}
